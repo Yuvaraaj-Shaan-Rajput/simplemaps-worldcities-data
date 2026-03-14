@@ -25,15 +25,12 @@ Once this repository is public, you can load the dataset directly in Colab:
 ```python
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/worldcities.csv"
+url = "https://raw.githubusercontent.com/Yuvaraaj-Shaan-Rajput/simplemaps-worldcities-data/main/worldcities.csv"
 df = pd.read_csv(url)
 
 df.head()
 ```
 
-Replace:
-- `YOUR_USERNAME` with your GitHub username
-- `YOUR_REPO` with the repository name
 
 ## Attribution
 Dataset provided by **SimpleMaps**:
